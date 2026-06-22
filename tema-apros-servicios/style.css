@@ -1,0 +1,22 @@
+/*
+Theme Name:  Apros Servicios
+Theme URI:   https://apros.com
+Author:      APROS
+Author URI:  https://apros.com
+Description: Tema personalizado para la landing page de Servicios APROS. Desarrollado como parte de la prueba técnica. Incluye página de servicios con filtrado y ordenamiento mediante JavaScript vanilla.
+Version:     1.0.0
+Requires at least: 6.0
+Tested up to:      6.5
+Requires PHP:      7.4
+License:           GNU General Public License v2 or later
+License URI:       http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       apros-servicios
+Tags:              custom, landing-page, one-page, responsive
+*/
+
+/*
+ * Este archivo es requerido por WordPress para reconocer el tema.
+ * Los estilos reales de la landing se encuentran en:
+ * assets/css/servicios-apros.css
+ * y se registran en functions.php mediante wp_enqueue_styles().
+ */
